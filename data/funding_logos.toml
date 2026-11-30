@@ -1,0 +1,37 @@
+# Funding logos, shown at the top right of project pages. A project lists the logos it needs in its
+# front matter, e.g. funding_logos = ["bmbf", "itea3"].
+#
+# Use only the official files of the funding bodies, unaltered (no cropping, recoloring or use of a
+# ministry's emblem without its funding line), and put them into static/funding/. Best source: the
+# project's own website, which shows the files the consortium received from the funding body; see
+# MANUAL.md, section "Funding logos". The files are not covered by the MIT license (see README.md).
+#
+# Fields:
+#   file    path below static/, e.g. "funding/bmbf-en.jpg"
+#   alt     the text of the logo, read out by screen readers (the funding line, word for word)
+#   width   optional: maximum display width in pixels (for small files; default: the full box)
+#   url     optional: link of the logo
+#   source  where the file comes from (for maintainers, not shown)
+#
+# A logo whose file is missing in static/funding/ is skipped, with a warning when building.
+
+# PHyMoS
+[bmwk-nextgenerationeu]
+file = "funding/bmwk-nextgenerationeu-en.svg"
+alt = "Funded by the European Union – NextGenerationEU. Supported by the Federal Ministry for Economic Affairs and Climate Action on the basis of a decision by the German Bundestag"
+source = "PHyMoS website, https://phymos.de/BMWK-EU_Gef%c3%b6rdert2023_en_RGB.svg"
+
+# OpenSCALING, UPSIM (German partners)
+[bmbf]
+file = "funding/bmbf-en.jpg"
+alt = "Sponsored by the Federal Ministry of Education and Research"
+width = 220
+source = "OpenSCALING website, https://openscaling.org/BMBF_en.jpg"
+
+# UPSIM
+[itea3]
+file = "funding/itea3.png"
+alt = "ITEA 3"
+width = 180
+url = "https://itea4.org"
+source = "UPSIM website (closed; Internet Archive copy of 2023), https://www.upsim-project.eu/wp-content/uploads/2020/11/ITEA3_Fordergeber-e1604780194907.png"

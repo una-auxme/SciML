@@ -2,7 +2,7 @@
 title = "Proper Hybrid Models for Smarter Vehicles"
 acronym = "PHyMoS"
 funding = "public"                       # public | internal
-funder = "BMWK"                          # German Federal Ministry for Economic Affairs and Climate Action
+funder = "BMWK and EU"                   # German Federal Ministry for Economic Affairs and Climate Action; EU (NextGenerationEU)
 grant = "19I20022H"
 start = "2021-03"
 end = "2024-08"
@@ -16,12 +16,13 @@ publications = [                         # DOIs of project publications shown on
   "10.1109/AIM46323.2023.10196190",
   "10.3384/ecp204141",
 ]
+funding_logos = ["bmwk-nextgenerationeu"]
 weight = 5
 +++
 
 **PHyMoS** (*Proper Hybrid Models for Smarter Vehicles*) was a research project funded by the German
-Federal Ministry for Economic Affairs and Climate Action (BMWK), running from March 2021 to
-August 2024.
+Federal Ministry for Economic Affairs and Climate Action (BMWK) and by the European Union through
+NextGenerationEU, running from March 2021 to August 2024.
 
 The vehicle of the future is "smart": it adapts flexibly to changes in its surroundings and makes
 decisions on its own. For this, it needs models of itself and of its environment that predict the
