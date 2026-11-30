@@ -2,13 +2,36 @@
 {{- $p := .Params }}
 {{- $period := partial "project-status.html" . }}
 {{- $done := $period.done }}
+{{- /* Funding logos (data/funding_logos.toml); a logo whose file is missing is skipped */ -}}
+{{- $logos := slice }}
+{{- range $p.funding_logos }}
+  {{- $l := index hugo.Data.funding_logos . }}
+  {{- if not $l }}
+    {{- warnf "%s: funding logo %q is not defined in data/funding_logos.toml" $.File.Path . }}
+  {{- else if not (fileExists (printf "static/%s" $l.file)) }}
+    {{- warnf "%s: funding logo %q: file static/%s is missing (see MANUAL.md, \"Funding logos\")" $.File.Path . $l.file }}
+  {{- else }}
+    {{- $logos = $logos | append $l }}
+  {{- end }}
+{{- end }}
 <div class="container">
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></nav>
   <article class="project-page">
-    <header class="project-head">
-      <p class="eyebrow">{{ if eq $p.funding "internal" }}Internal project{{ else }}{{ $p.funder | default "Funded project" }}{{ end }}</p>
-      <h1>{{ with $p.acronym }}<span class="acronym">{{ . }}</span>{{ end }}{{ .Title }}</h1>
-      {{- with .RawSummary }}<p class="lead">{{ . | $.RenderString }}</p>{{ end }}
+    <header class="project-head{{ if $logos }} has-logos{{ end }}">
+      <div class="project-intro">
+        <p class="eyebrow">{{ if eq $p.funding "internal" }}Internal project{{ else }}{{ $p.funder | default "Funded project" }}{{ end }}</p>
+        <h1>{{ with $p.acronym }}<span class="acronym">{{ . }}</span>{{ end }}{{ .Title }}</h1>
+        {{- with .RawSummary }}<p class="lead">{{ . | $.RenderString }}</p>{{ end }}
+      </div>
+      {{- /* Top right, visible without scrolling, as the funding bodies require */ -}}
+      {{- with $logos }}
+      <div class="funding-logos">
+        {{- range . }}
+        {{- $style := "" }}{{ with .width }}{{ $style = printf "max-width: %dpx" (int .) }}{{ end }}
+        {{- if .url }}<a href="{{ .url }}"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>{{ end }}<img src="{{ .file | relURL }}" alt="{{ .alt }}"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>{{ if .url }}</a>{{ end }}
+        {{- end }}
+      </div>
+      {{- end }}
     </header>
 
     {{- with .Resources.GetMatch "cover.*" }}

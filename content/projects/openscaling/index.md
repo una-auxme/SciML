@@ -11,6 +11,7 @@ members = ["tobias-thummerer", "andreas-hofmann", "julius-aka"]   # folder names
 partners = ["Robert Bosch GmbH (coordinator)", "25 further partners from France, Germany, Hungary and Sweden"]
 website = "https://openscaling.org"
 publications = ["10.3384/ecp218435"]     # DOIs of project publications shown on this page
+funding_logos = ["bmbf"]
 weight = 1
 +++
 
@@ -28,6 +29,9 @@ electrified vehicles.
 Our group contributes to the project's work on **physics-enhanced neural ODEs (PeN-ODEs)**: hybrid
 models that extend physical simulation models with neural networks, and their integration into
 Modelica-based workflows.
+
+In Germany, the project is funded by the Federal Ministry of Education and Research (BMBF) under
+grant 01IS23062H.
 
 More information: [project page at ITEA](https://itea4.org/project/openscaling.html) ·
 [openscaling.org](https://openscaling.org)

@@ -18,6 +18,7 @@ publications = [                         # DOIs of project publications shown on
   "10.3384/ecp218575",
   "10.1016/j.neucom.2025.131358",
 ]
+funding_logos = ["bmbf", "itea3"]
 weight = 4
 +++
 
@@ -34,6 +35,8 @@ Mock-up Units (FMUs) are combined with neural networks, which learn the effects 
 model does not capture. NeuralFMUs are available in the open-source Julia packages
 [FMI.jl](https://github.com/JuliaFMI/FMI.jl) and [FMIFlux.jl](https://github.com/JuliaFMI/FMIFlux.jl).
 The publications below were funded in part by UPSIM.
+
+In Germany, the project was funded by the Federal Ministry of Education and Research (BMBF).
 
 More information: [project page at ITEA](https://itea4.org/project/upsim.html) ·
 [upsim-project.eu](https://www.upsim-project.eu)

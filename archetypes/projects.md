@@ -10,6 +10,7 @@ summary = "One or two sentences for the project card."
 members = []                    # folder names in content/members/
 partners = []
 website = ""
+funding_logos = []              # public projects: keys from data/funding_logos.toml, e.g. ["bmftr", "itea"]
 weight = 10
 +++
 

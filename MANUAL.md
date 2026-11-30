@@ -96,6 +96,42 @@ folder names; the build fails with a clear message if one does not exist. `start
 year (`2026`) or a month (`"2026-07"`, with quotes). Projects whose `end` has passed are shown as
 completed and no longer appear under "Current projects" on the home page.
 
+### Funding logos
+
+Publicly funded projects must show the logos of their funding bodies. List them in the project's
+front matter, e.g. `funding_logos = ["bmftr", "itea"]`; they appear in a white box at the top right
+of the project page (below the summary on phones), visible without scrolling. The available logos
+are defined once in `data/funding_logos.toml` (file, the funding line as alt text for screen readers,
+optional link); the files themselves go into `static/funding/`. A logo whose file is still missing is
+skipped, with a warning when the site is built.
+
+Use only the official files, unaltered: no cropping, recoloring, or emblem without its funding line
+(a ministry's logo without "Funded/Supported by …" must not be used). They are not covered by the
+MIT license of this repository.
+
+**First choice: the project's own website.** It shows the files the consortium received from the
+funding body, in the version valid for the project (e.g. the ministry's name at the time). For a
+closed website, the [Internet Archive](https://web.archive.org) usually has a copy. Note the source
+in `data/funding_logos.toml`. The current logos:
+
+| Project | Logos | Taken from |
+| --- | --- | --- |
+| PHyMoS | EU NextGenerationEU + BMWK | phymos.de |
+| OpenSCALING | BMBF | openscaling.org |
+| UPSIM | BMBF, ITEA 3 | openscaling.org (BMBF; the UPSIM site shows it without funding line), upsim-project.eu via the Internet Archive (ITEA 3) |
+
+Otherwise, the official sources:
+
+| Logo | Official source |
+| --- | --- |
+| German federal ministries, e.g. BMWE ("Supported by … on the basis of a decision by the German Bundestag"), BMFTR, formerly BMBF ("Funded by …") | [Styleguide der Bundesregierung, Bildwortmarke mit Förderzusatz](https://styleguide.bundesregierung.gov.de/sg-de/basiselemente/bildwortmarke/2048318-2048318): `BMWE_Fz.zip`, `BMFTR_Fz.zip`, ... in German and English. The download needs a login from the funding body, usually via the project administrator (Projektträger). The BMFTR asks to approve the first use of its logo (publikationen@bmftr.bund.de). Only the version with the funding line may be used. |
+| EU: "Funded by the European Union", "… – NextGenerationEU" | [European Commission, download centre for visual elements](https://ec.europa.eu/regional_policy/information-sources/logo-download-center_en), freely available (`funded_en.zip`, `nextgenerationeu_en.zip`). |
+| Combined logos (e.g. NextGenerationEU together with the BMWE) | The project administrator of the funding program. |
+| ITEA (ITEA 3, ITEA 4 projects) | The ITEA Office (communications@itea4.org). ITEA asks project web pages to show its logo, linked to itea4.org, and to mention ITEA, Eureka and the national funding bodies. |
+
+For projects that have ended, keep the logos: the duty to acknowledge the funding does not end with
+the project.
+
 ### Add news
 
 Create `content/news/2026-11-18-short-title.md` with `title`, `date` and one or two sentences.

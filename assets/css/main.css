@@ -495,6 +495,12 @@ h1 .acronym { font-size: 1rem; margin-bottom: .4rem; }
 .project-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 .project-facts { border: 1px solid var(--border); border-radius: var(--radius); padding: 1.35rem 1.5rem; background: var(--bg-soft); font-size: .95rem; }
 .project-facts dl { margin: 0; display: grid; gap: 1rem; }
+/* Funding logos: top right of a project page, always on white (as the funding bodies require) */
+.project-head.has-logos { max-width: none; display: grid; grid-template-columns: minmax(0, 50rem) 300px; justify-content: space-between; gap: 1.5rem clamp(2rem, 5vw, 4rem); align-items: start; }
+.funding-logos { display: grid; gap: 1.1rem; justify-items: center; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem; }
+.funding-logos img { display: block; width: 100%; max-width: 270px; height: auto; }
+.funding-logos a { display: block; width: 100%; max-width: 270px; }
+@media (max-width: 900px) { .project-head.has-logos { grid-template-columns: 1fr; } .funding-logos { max-width: 320px; } }
 .project-facts dt { color: var(--text-3); font-size: .78rem; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; }
 .project-facts dd { margin: .15rem 0 0; }
 .project-facts dd ul { margin: 0; padding-left: 1.1rem; }

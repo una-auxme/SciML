@@ -39,6 +39,7 @@ permission of the respective rights holders:
 | `static/logo/*`, `static/favicon.svg`, `static/favicon.ico`, `static/apple-touch-icon.png` | Logo of the SciML Research Group, all rights reserved |
 | `content/members/*/photo.jpg` | Portrait photographs, all rights reserved |
 | `content/projects/juliafmi/cover.svg` | Contains the logo of [FMI.jl](https://github.com/JuliaFMI/FMI.jl), © the JuliaFMI developers |
+| `static/funding/*` | Logos of funding bodies (German federal ministries, European Union, ITEA, ...), used as required by the funding conditions; rights with the respective institutions |
 
 **Third-party content.** The abstracts in `data/publication_map.json` are quoted from the respective
 publications; their copyright remains with the authors and publishers. The publication metadata in
