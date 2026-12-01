@@ -5,7 +5,8 @@ format = "Hands-on workshop"
 start = 2024-07-09
 location = "Eindhoven University of Technology, Netherlands"
 role = "Given by"
-people = ["tobias-thummerer", "lars-mikelsons"]
+people = ["tobias-thummerer"]
+guests = ["Lars Mikelsons"]
 youtube = "sQ2MXSswrSo"
 
 [[links]]

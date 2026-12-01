@@ -3,7 +3,7 @@ title = "Benjamin Schaab"
 prefix = ""
 suffix = "M.Sc."                         # shown after the name
 position = "Research associate"
-group = "researcher"  # chair | lead | postdoc | researcher | phd | staff | student
+group = "researcher"  # lead | postdoc | researcher | phd | staff | student
 weight = 50                               # order within the group
 
 email = "benjamin.schaab@uni-a.de"

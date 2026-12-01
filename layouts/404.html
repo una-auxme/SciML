@@ -2,9 +2,13 @@
 <div class="container narrow">
   <article class="page not-found">
     <p class="eyebrow">Error 404</p>
-    <h1>Page not found</h1>
-    <p>The page you are looking for does not exist or has moved.</p>
+    <h1>This page diverged</h1>
+    <p>The page you are looking for does not exist or has moved. Our solver recommends a smaller step size:</p>
     <p><a class="btn btn-primary" href="{{ site.Home.RelPermalink }}">Back to the homepage {{ partial "icon.html" "arrow" }}</a></p>
+    <p class="muted">Or continue with
+      {{- $links := slice }}
+      {{- range site.Menus.main }}{{ $links = $links | append (printf `<a href="%s">%s</a>` .URL .Name) }}{{ end }}
+      {{ delimit $links ", " " or " | safeHTML }}.</p>
   </article>
 </div>
 {{ end }}

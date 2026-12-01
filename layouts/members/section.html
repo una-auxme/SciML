@@ -12,6 +12,22 @@
   </div>
 </section>
 
+{{- /* The chair the group belongs to (front matter [chair] in content/members/_index.md) */}}
+{{- with .Params.chair }}
+<div class="container">
+  <aside class="chair-panel" aria-label="Chair of Mechatronics">
+    <a class="chair-panel-logo" href="{{ site.Params.chairURL }}"><img src="{{ site.Params.chairLogo | relURL }}" alt="{{ site.Params.chairName }}"></a>
+    <div class="chair-panel-text">
+      <p>The SciML Research Group is part of the <a href="{{ site.Params.chairURL }}">Chair of Mechatronics</a> at the University of Augsburg, headed by</p>
+      <div class="chair-head">
+        {{- with $.Resources.GetMatch .photo }}{{ $img := .Fill "112x112 Top" }}<img class="chair-head-photo" src="{{ $img.RelPermalink }}" width="56" height="56" alt="">{{ end }}
+        <span><a class="chair-head-name" href="{{ .profile }}">{{ .head }}</a><span class="chair-head-role">{{ .role }}</span></span>
+      </div>
+    </div>
+  </aside>
+</div>
+{{- end }}
+
 <div class="container member-groups">
   {{- $active := slice }}
   {{- $former := slice }}

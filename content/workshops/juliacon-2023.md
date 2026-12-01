@@ -5,7 +5,8 @@ format = "Hands-on workshop"
 start = 2023-07-25
 location = "Massachusetts Institute of Technology, Cambridge, USA"
 role = "Given by"
-people = ["tobias-thummerer", "lars-mikelsons"]
+people = ["tobias-thummerer"]
+guests = ["Lars Mikelsons"]
 youtube = "X_u0KlZizD4"
 
 [[links]]

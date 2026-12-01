@@ -35,11 +35,6 @@ disableKinds = ["taxonomy", "term"]
   [[params.memberGroups]]
     key = "lead"
     label = "Head of research group"
-    inline = true
-  [[params.memberGroups]]
-    key = "chair"
-    label = "Head of corresponding chair"
-    inline = true
   [[params.memberGroups]]
     key = "postdoc"
     label = "Postdoctoral researchers"
@@ -74,7 +69,7 @@ disableKinds = ["taxonomy", "term"]
 
 [menus]
   [[menus.main]]
-    name = "Members"
+    name = "Team"
     pageRef = "/members"
     weight = 10
   [[menus.main]]

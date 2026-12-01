@@ -40,7 +40,7 @@
      "key": "general-methods",
      "name": "General Methods",
      "color": "#8a94a6",
-     "count": 7
+     "count": 6
     }
    ],
    "layout": {
@@ -80,7 +80,7 @@
      "key": "imitation-learning",
      "name": "Imitation Learning",
      "color": "#eda100",
-     "count": 4
+     "count": 3
     },
     {
      "key": "control-optimization",
@@ -526,19 +526,6 @@
    },
    "assigned": {
     "applications": "keywords",
-    "methods": "keywords"
-   }
-  },
-  {
-   "id": "tb7277e3fa321",
-   "cited_by": 0,
-   "openalex": [],
-   "topics": {
-    "applications": "general-methods",
-    "methods": "imitation-learning"
-   },
-   "assigned": {
-    "applications": "fallback",
     "methods": "keywords"
    }
   },

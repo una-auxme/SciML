@@ -54,14 +54,6 @@ doi = "10.1109/ITSC48978.2021.9564456"
 title = "Learning to Drive from Observations while Staying Safe"
 doi = "10.1109/IVWorkshops54471.2021.9669229"
 
-# Submission on OpenReview (no DOI); published in 2023 as "Imitation learning by state-only
-# distribution matching" (Applied Intelligence).
-[[override]]
-title = "State-only imitation learning by trajectory distribution matching"
-type = "preprint"
-venue = "OpenReview"
-url = "https://openreview.net/forum?id=qmf56RZbzFJ"
-
 # Publications that are not on ORCID (better: add them to your ORCID record!).
 # If you give a DOI, missing metadata is fetched automatically.
 # `authors` are matched to members by name; `members` can list member folders explicitly.

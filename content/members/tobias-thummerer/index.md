@@ -2,7 +2,7 @@
 title = "Tobias Thummerer"
 prefix = "Dr. rer. nat."
 position = "Head of research group"
-group = "lead"  # chair | lead | postdoc | researcher | phd | staff | student
+group = "lead"  # lead | postdoc | researcher | phd | staff | student
 weight = 1                               # order within the group
 
 email = "tobias.thummerer@uni-a.de"

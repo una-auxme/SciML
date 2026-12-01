@@ -2,7 +2,7 @@
 title = "Damian Boborzi"
 prefix = "Dr.-Ing."
 position = "Postdoctoral researcher"
-group = "postdoc"  # chair | lead | postdoc | researcher | phd | staff | student
+group = "postdoc"  # lead | postdoc | researcher | phd | staff | student
 weight = 1                               # order within the group
 
 email = "damian.boborzi@uni-a.de"

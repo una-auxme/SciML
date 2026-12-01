@@ -2,7 +2,7 @@
 title = "Andreas Hofmann"
 prefix = "Dipl.-Ing."
 position = "Research associate"
-group = "researcher"  # chair | lead | postdoc | researcher | phd | staff | student
+group = "researcher"  # lead | postdoc | researcher | phd | staff | student
 weight = 20                               # order within the group
 
 email = "andreas.hofmann@uni-a.de"

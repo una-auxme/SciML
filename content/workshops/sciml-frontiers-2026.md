@@ -6,8 +6,8 @@ start = 2026-09-22
 end = 2026-09-23
 location = "University of Augsburg, Germany"
 role = "Organized by"
-people = ["andreas-hofmann", "lars-mikelsons"]
-guests = ["Michael Schlottke-Lakemper"]
+people = ["andreas-hofmann"]
+guests = ["Lars Mikelsons", "Michael Schlottke-Lakemper"]
 
 [[links]]
   label = "Workshop website"

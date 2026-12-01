@@ -10,5 +10,5 @@ directions for Scientific Machine Learning set out in 2018 and discussed the fut
 of the field in a keynote, technical talks and breakout sessions.
 
 The workshop was organized by [Andreas Hofmann](/members/andreas-hofmann/) together with
-[Lars Mikelsons](/members/lars-mikelsons/) and Michael Schlottke-Lakemper, and hosted by the Centre for
+[Lars Mikelsons](https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/imech/team/lars-mikelsons/) and Michael Schlottke-Lakemper, and hosted by the Centre for
 Advanced Analytics and Predictive Sciences (CAAPS) at the University of Augsburg.
