@@ -3,7 +3,7 @@ title = "{{ replace .File.ContentBaseName "-" " " | title }}"
 prefix = ""                     # e.g. "Dr." or "Prof. Dr.", shown before the name
 suffix = "M.Sc."                # e.g. "M.Sc.", shown after the name
 position = "Research associate"
-group = "researcher"            # chair | lead | postdoc | researcher | phd | staff | student
+group = "researcher"            # lead | postdoc | researcher | phd | staff | student
 weight = 10
 
 email = ""

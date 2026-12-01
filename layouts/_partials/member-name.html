@@ -1,0 +1,14 @@
+{{- /*
+  Name of a member as title (`prefix`), first name and surname with degree (`suffix`), each in its own
+  span: on member cards on three lines with a large, bold first name; on the member page on one line
+  with only the first name bold (styles in main.css). The first name is everything before the last word of `title`, or the
+  field `forename` for names like "Anna van der Berg". Screen readers read it as one line.
+  Context: member page. Used by members/page.html and member-card.html (wrapped in .member-name).
+*/ -}}
+{{- $p := .Params }}
+{{- $name := strings.TrimSpace .Title }}
+{{- $given := $p.forename | default (replaceRE `\s+\S+$` "" $name) }}
+{{- $family := strings.TrimSpace (strings.TrimPrefix $given $name) }}
+{{- with $p.prefix }}<span class="name-prefix">{{ . }}</span> {{ end -}}
+<span class="name-given">{{ $given }}</span>
+{{- with $family }} <span class="name-family">{{ . }}{{ with $p.suffix }}, {{ . }}{{ end }}</span>{{ end -}}

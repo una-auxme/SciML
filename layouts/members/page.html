@@ -6,7 +6,7 @@
 {{- $p := .Params }}
 
 <div class="container">
-  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a></nav>
   <article class="member-layout">
     <aside class="member-aside">
       {{ partial "avatar.html" (dict "page" . "sizes" "(min-width: 900px) 240px, 160px" "class" "avatar-xl") }}
@@ -25,7 +25,7 @@
 
     <div class="member-main">
       <header class="member-head">
-        <h1>{{ with $p.prefix }}<span class="prefix">{{ . }}</span> {{ end }}{{ .Title }}{{ with $p.suffix }}<span class="prefix">, {{ . }}</span>{{ end }}</h1>
+        <h1 class="member-name">{{ partial "member-name.html" . }}</h1>
         {{- $st := partial "member-status.html" . }}
         <p class="member-position">{{ if $st.former }}Former member{{ with $st.period }} ({{ . }}){{ end }} · {{ end }}{{ $p.position }}{{ with $p.now }} · now: {{ . }}{{ end }}</p>
         {{- with $p.interests }}<p class="tags">{{ range . }}<span class="tag">{{ . }}</span>{{ end }}</p>{{ end }}

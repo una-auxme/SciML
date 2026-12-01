@@ -19,6 +19,7 @@ after a visitor clicks play.
 | Publication map (home page) | automatic, topics in the `[map]` section of `publications.toml` |
 | Group photo | `content/group-photo.jpg` (any `group-photo.*` works; shown instead of the map with `publicationMap = false` in `content/_index.md`) |
 | Members | `content/members/<name>/index.md` (+ optional `photo.jpg`) |
+| Team page intro, chair panel (head of the Chair of Mechatronics) | `content/members/_index.md` (section `[chair]`, photo next to it) |
 | Projects | `content/projects/<name>/index.md` (+ optional `cover.jpg`) |
 | News | `content/news/<date>-<title>.md` |
 | Awards | `content/awards/<date>-<name>.md` (shown on the members' pages; news created automatically) |
@@ -47,7 +48,7 @@ after a visitor clicks play.
 | `prefix` | Academic title shown before the name, e.g. `Dr.` |
 | `suffix` | Degree shown after the name, e.g. `M.Sc.` |
 | `position` | Shown below the name, e.g. `Research associate` |
-| `group` | Section on the members page: `chair`, `lead`, `postdoc`, `researcher`, `phd`, `staff`, `student` (labels and order in `hugo.toml`). Keep it when the person leaves: `left` moves them to "Former members". |
+| `group` | Section on the team page: `lead`, `postdoc`, `researcher`, `phd`, `staff`, `student` (labels and order in `hugo.toml`). Keep it when the person leaves: `left` moves them to "Former members". |
 | `weight` | Order within the section (smaller comes first) |
 | `email`, `phone`, `office`, `website` | Contact details (all optional) |
 | `orcid`, `scholar`, `github`, `linkedin` | Profile links: ORCID iD, Google Scholar user id, GitHub user name (each also works as the full profile URL), LinkedIn URL |
@@ -56,7 +57,7 @@ after a visitor clicks play.
 | `now` | After leaving: current position, e.g. `"Research engineer at Example GmbH"` |
 | `news`, `welcome`, `farewell` | `news = false` switches off the welcome and farewell news; `welcome`/`farewell` replace their generated text |
 | `name_variants` | Other spellings of the name in author lists, e.g. `["J. Doe"]` |
-| `group_publications` | `false` lists this person's papers group-wide only when a group member co-authored them (used for the head of chair) |
+| `group_publications` | `false` lists this person's papers group-wide only when a group member co-authored them (e.g. for a professor who also publishes much outside the group) |
 
 The text below the front matter is the research statement. Math works: `$f_\theta(x)$`.
 
@@ -210,7 +211,7 @@ To fix things, edit `publications.toml`:
 To update right away: *Actions → Content update → Run workflow*.
 
 Only papers with at least one group member (in the group during that year) are listed group-wide.
-Papers of the head of chair (`group_publications = false`) count only when co-authored by a group
+Papers of a member with `group_publications = false` count only when co-authored by a group
 member; all of that person's papers still appear on their own member page.
 
 ### News for new publications

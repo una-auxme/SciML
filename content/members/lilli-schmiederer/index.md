@@ -3,7 +3,7 @@ title = "Lilli Schmiderer"
 prefix = ""
 suffix = ""
 position = "Student assistant"
-group = "student"  # chair | lead | postdoc | researcher | phd | staff | student
+group = "student"  # lead | postdoc | researcher | phd | staff | student
 weight = 10                              # order within the group
 
 email = ""

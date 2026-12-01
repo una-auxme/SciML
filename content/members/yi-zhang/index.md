@@ -3,7 +3,7 @@ title = "Yi Zhang"
 prefix = ""
 suffix = "M.Sc."                         # shown after the name
 position = "Research associate"
-group = "researcher"  # chair | lead | postdoc | researcher | phd | staff | student
+group = "researcher"  # lead | postdoc | researcher | phd | staff | student
 weight = 70                               # order within the group
 
 email = "yi.zhang@uni-a.de"
@@ -19,7 +19,7 @@ interests = ["Bayesian deep learning", "Generative AI", "Normalizing flows", "Si
 joined = 2021                            # first day in the group: a year (2022) or an exact date (2022-04-01)
 +++
 
-Yi Zhang has been a research associate at the Chair of Mechatronics since 2021. Yi holds a master's
+Yi has been a research associate at the Chair of Mechatronics since 2021. Yi holds a master's
 degree in electrical engineering and information technology from the University of Stuttgart.
 
 Yi's research develops probabilistic deep learning methods, in particular normalizing-flow-based Bayesian inference, for system identification, state estimation and data-driven control of physical systems under uncertainty, and applies them with industry partners in automotive, robotics and sensor manufacturing.
