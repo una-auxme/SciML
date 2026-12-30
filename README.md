@@ -1,5 +1,7 @@
 # SciML Research Group website
 
+The website can be found [here](https://una-auxme.github.io/SciML/).
+
 Website of the Scientific Machine Learning (SciML) Research Group at the
 [Chair of Mechatronics (AuxMe)](https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/imech/),
 University of Augsburg: members, projects, publications, software, workshops and news.
